@@ -1,0 +1,7 @@
+# created by virtualenv automatically
+.venv
+.idea
+pyvenv.cfg
+CACHEDIR.TAG
+.DS_Store
+.env

@@ -1,0 +1,24 @@
+model_list:
+#  - model_name: gpt-4o
+#    litellm_params:
+#      model: azure/my_azure_deployment
+#      api_base: os.environ/AZURE_API_BASE
+#      api_key: os.environ/AZURE_API_KEY
+#      api_version: "2025-01-01-preview"
+  - model_name: qwen2.5-3b
+    litellm_params:
+      model: ollama/qwen2.5:3b
+      api_base: http://host.rancher-desktop.internal:11434
+  - model_name: deepseek-chat
+    litellm_params:
+      model: deepseek/deepseek-chat
+      api_key: os.environ/DEEPSEEK_API_KEY
+  - model_name: minimax-m2-7
+    litellm_params:
+      model: minimax/MiniMax-M2.7-highspeed
+      api_key: os.environ/MINIMAX_API_KEY
+      api_base: https://api.minimaxi.com/v1
+
+general_settings:
+  master_key: sk-1234 # 🔑 your proxy admin key (must start with sk-)
+  database_url: "postgresql://llmproxy:dbpassword9090@db:5432/litellm"
